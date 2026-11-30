@@ -1,0 +1,8 @@
+Portfolio Study Skills – ISET de Radès
+
+Ouvrir index.html dans un navigateur pour consulter le site.
+Les pages utilisent uniquement HTML, CSS et JavaScript simples, sans framework.
+
+Les lecteurs vidéo sont intégrés aux pages Accueil, Lois du temps et Recherche.
+Placez les fichiers MP4 dans videos/ en respectant exactement les noms indiqués
+dans videos/LISEZ-MOI.txt.

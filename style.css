@@ -1,0 +1,176 @@
+/* Styles simples du portfolio Study Skills */
+:root {
+  --bleu: #173b63;
+  --bleu-clair: #eaf2f8;
+  --vert: #3d806d;
+  --texte: #263445;
+  --gris: #667586;
+  --fond: #f7f9fb;
+  --blanc: #ffffff;
+  --bordure: #e1e7ed;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+.conteneur { width: min(1100px, 90%); margin: 0 auto; }
+.site-header {
+  background: var(--blanc);
+  border-bottom: 1px solid var(--bordure);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.barre-navigation {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo { color: var(--bleu); font-size: 1.08rem; font-weight: 700; text-decoration: none; }
+.logo span { display: block; color: var(--gris); font-size: .75rem; font-weight: 400; letter-spacing: 1px; }
+.navigation { display: flex; align-items: center; gap: 7px; }
+.navigation a {
+  color: var(--texte); text-decoration: none; padding: 9px 11px;
+  border-radius: 7px; font-size: .91rem; transition: background .2s, color .2s;
+}
+.navigation a:hover, .navigation a.actif { color: var(--bleu); background: var(--bleu-clair); }
+.bouton-menu { display: none; border: 0; background: var(--bleu-clair); color: var(--bleu); padding: 9px 12px; border-radius: 6px; font-size: 1.2rem; cursor: pointer; }
+.hero {
+  display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 42px;
+  padding: 58px 0 42px;
+}
+h1, h2, h3 { line-height: 1.25; color: var(--bleu); }
+h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); margin: 8px 0 18px; }
+h1 span { color: var(--vert); }
+h2 { font-size: clamp(1.55rem, 3vw, 2rem); margin: 0 0 15px; }
+h3 { font-size: 1.15rem; margin: 8px 0 10px; }
+p { margin-top: 0; }
+.surtitre { color: var(--vert); text-transform: uppercase; font-size: .76rem; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 8px; }
+.illustration-hero { width: 100%; border-radius: 15px; box-shadow: 0 10px 28px #173b6318; }
+.bouton {
+  display: inline-block; margin-top: 12px; background: var(--bleu); color: white;
+  padding: 11px 18px; border-radius: 7px; text-decoration: none; font-weight: 700;
+}
+.bouton:hover { background: var(--vert); }
+.section { padding: 38px 0; }
+.titre-section { max-width: 760px; margin-bottom: 22px; }
+.grille { display: grid; gap: 18px; }
+.cartes { grid-template-columns: repeat(3, 1fr); }
+.carte {
+  background: var(--blanc); border: 1px solid var(--bordure); border-radius: 12px;
+  padding: 22px; box-shadow: 0 4px 14px #173b6308;
+}
+.carte p:last-child { margin-bottom: 0; }
+.carte:hover { border-color: #b7cbdc; }
+.numero { color: var(--vert); font-size: .82rem; font-weight: 700; letter-spacing: 1px; }
+.lien { color: var(--vert); font-weight: 700; text-decoration: none; }
+.lien:hover { text-decoration: underline; }
+.page-intro { padding: 52px 0 24px; max-width: 800px; }
+.page-intro h1 { font-size: clamp(2.1rem, 4vw, 3rem); }
+.video-conteneur {
+  width: min(750px, 100%);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #eaf2f8;
+}
+.video-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: clamp(16px, 4vw, 30px);
+  border: 2px dashed #b7cbdc;
+  border-radius: 12px;
+  background: var(--bleu-clair);
+}
+.video-placeholder h3 { margin-top: 0; }
+.video-placeholder p { margin-bottom: 5px; }
+.video-player {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #111;
+}
+.video-zone {
+  display: flex; align-items: center; gap: 20px; padding: 24px;
+  border: 2px dashed #b7cbdc; border-radius: 12px; background: var(--bleu-clair);
+}
+.video-zone h3 { margin-top: 0; }
+.video-zone p { margin-bottom: 5px; }
+.video-icone {
+  flex: 0 0 58px; height: 58px; display: grid; place-items: center;
+  border-radius: 50%; color: white; background: var(--bleu); font-size: 1.3rem;
+}
+.petit, .legende, .texte-faible { color: var(--gris); font-size: .9rem; }
+code { background: #edf1f5; color: #284b6c; padding: 2px 5px; border-radius: 4px; }
+.conclusion { background: var(--bleu-clair); padding: 28px; border-radius: 12px; margin: 25px 0 55px; }
+.conclusion p { margin-bottom: 0; }
+.grille-lois { grid-template-columns: repeat(2, 1fr); }
+.entete-carte { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.etiquette { background: #edf5f1; color: var(--vert); border-radius: 20px; padding: 4px 10px; font-size: .78rem; font-weight: 700; }
+.loi h3 { margin-top: 13px; }
+.conseil { border-top: 1px solid var(--bordure); padding-top: 12px; }
+.tableau-defilement { overflow-x: auto; border: 1px solid var(--bordure); border-radius: 10px; background: white; }
+table { width: 100%; border-collapse: collapse; min-width: 560px; }
+th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--bordure); vertical-align: top; }
+th { background: var(--bleu-clair); color: var(--bleu); }
+tr:last-child td { border-bottom: 0; }
+.liste-points { padding-left: 22px; }
+.liste-points li, .etapes li { margin: 8px 0; }
+.smart { grid-template-columns: repeat(5, 1fr); }
+.lettre { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; background: var(--bleu-clair); color: var(--bleu); font-size: 1.2rem; font-weight: 700; }
+.exemple, .note { background: #f0f6f3; border-left: 4px solid var(--vert); border-radius: 7px; padding: 17px 20px; margin-top: 20px; }
+.exemple p:last-child { margin-bottom: 0; }
+.eisenhower { grid-template-columns: repeat(2, 1fr); }
+.eisenhower .carte { min-height: 130px; }
+.deux-colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+.visuel-simple { min-height: 190px; background: var(--bleu-clair); border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--bleu); gap: 4px; }
+.grand-chiffre { font-size: 4rem; line-height: 1; font-weight: 700; }
+.etapes { padding-left: 25px; }
+.cinq-s { grid-template-columns: repeat(5, 1fr); }
+.cinq-s .carte { padding: 17px; }
+.illustration-section img { display: block; width: 100%; max-height: 520px; object-fit: contain; background: white; border-radius: 12px; }
+.legende { margin: 8px 0 0; text-align: center; }
+.cartes-outils { grid-template-columns: repeat(3, 1fr); }
+.criteres { grid-template-columns: repeat(3, 1fr); }
+.attention { background: #fff7e8; border-left: 4px solid #d59b37; border-radius: 8px; padding: 24px; }
+.attention h2 { color: #805c1e; }
+footer { background: #17324f; color: #eaf2f8; padding: 23px 0; font-size: .9rem; }
+.signature small { display: block; margin-top: 6px; color: #b9c9d8; font-size: .72rem; letter-spacing: .02em; }
+@media (max-width: 850px) {
+  .navigation { gap: 0; }
+  .navigation a { padding: 8px; font-size: .82rem; }
+  .smart, .cinq-s { grid-template-columns: repeat(2, 1fr); }
+  .criteres { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .barre-navigation { min-height: 68px; flex-wrap: wrap; padding: 10px 0; }
+  .bouton-menu { display: block; }
+  .navigation { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; padding-bottom: 8px; }
+  .navigation.ouverte { display: flex; }
+  .navigation a { font-size: .95rem; padding: 10px; }
+  .hero { grid-template-columns: 1fr; padding-top: 35px; gap: 24px; }
+  .hero .illustration-hero { max-height: 300px; object-fit: cover; }
+  .cartes, .grille-lois, .eisenhower, .cartes-outils, .criteres, .deux-colonnes { grid-template-columns: 1fr; }
+  .smart, .cinq-s { grid-template-columns: repeat(2, 1fr); }
+  .page-intro { padding-top: 35px; }
+  .section { padding: 28px 0; }
+  .video-zone { align-items: flex-start; padding: 17px; }
+  .video-placeholder { gap: 12px; padding: 14px; }
+}
+@media (max-width: 390px) {
+  .smart, .cinq-s { grid-template-columns: 1fr; }
+  .video-icone { flex-basis: 44px; height: 44px; }
+}
